@@ -1,0 +1,74 @@
+﻿.form-label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.form-control {
+    height: 40px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+    .form-control:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    }
+
+.mx-2 {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.site-footer {
+    padding: 0 !important;
+    margin-top: auto !important;
+}
+
+.site-content {
+    flex: 1;
+}
+
+#gvArchive {
+    position: relative;
+}
+
+    #gvArchive thead {
+        position: sticky;
+        top: 0;
+        background-color: #fff;
+    }
+
+    #gvArchive th {
+        background-color: #fff;
+    }
+
+.dataTables_wrapper .dataTables_scroll {
+    overflow: auto;
+}
+
+.dataTables_wrapper .dataTables_scrollHead {
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+}
+
+.highlight {
+    background-color: yellow;
+}
+
+.alert {
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.success-message {
+    background-color: #c6efce;
+    border: 1px solid #3e8e41;
+    color: #3e8e41;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
